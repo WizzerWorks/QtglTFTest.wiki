@@ -16,7 +16,7 @@ These instructions describe how to construct documentation for browsing the glTF
 1. Ubuntu 14.04 64-bit Linux
 2. Node.js, version 0.10.25
 3. Matic (https://github.com/mattyod/matic)
-4. Jade
+4. Jade, version 1.11.0 (https://www.npmjs.com/package/jade)
 
 ## Installation Instructions
 
@@ -58,3 +58,9 @@ Install the Node.js matic package:
 ### Install Jade
 
 `$ sudo npm install -g jade`
+
+## Run Matic
+
+In the working directory, do
+
+`matic`
