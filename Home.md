@@ -2,7 +2,7 @@ This page provides information for building and using the QtglTFTest application
 
 # glTF Information
 
-Khronos Web Site: https://www.khronos.org/gltf
+Khronos Web Site: https://www.khronos.org/gltf  
 glTF 1.0 Specification: https://github.com/KhronosGroup/glTF/tree/master/specification/1.0
 
 # Generating Documentation
