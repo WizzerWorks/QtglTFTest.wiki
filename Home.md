@@ -44,7 +44,9 @@ Now you should have both the Node and npm commands working:
 
 `$ git clone https://github.com/KhronosGroup/glTF.git`
 
-## Install and configure Matic
+Copy the 1.0 schema files ('_*.schema.json_' files located under '**1.0/schema**' directory) to a working directory.
+
+## Install and Configure Matic
 
 Matic is a build tool for generating HTML documentation from JSON schemas
 
