@@ -51,10 +51,10 @@ Copy the 1.0 schema files ('_*.schema.json_' files located under '**1.0/schema**
 
 Matic is a build tool for generating HTML documentation from JSON schemas
 
-Install the Node.js package:
+Install the Node.js matic package:
 
-`npm install -g matic`
+`$ sudo npm install -g matic`
 
 ### Install Jade
 
-`$ npm install -g jade`
+`$ sudo npm install -g jade`
