@@ -1,6 +1,6 @@
 This page provides information for building and using the QtglTFTest application.
 
-# glTF Information
+# glTF Resources
 
 Khronos Web Site: https://www.khronos.org/gltf  
 glTF 1.0 Specification: https://github.com/KhronosGroup/glTF/tree/master/specification/1.0
@@ -11,6 +11,34 @@ These instructions describe how to construct documentation for browsing the glTF
 
 ## Dependencies
 
-1. Retrieve glTF 1.0 JSON schema  
-git clone https://github.com/KhronosGroup/glTF.git
-2. Install and configure Matic (https://github.com/mattyod/matic)
+1. Ubuntu 14.04 64-bit Linux
+2. Node.js, version xxx
+3. Matic
+
+## Installation Instructions
+
+### Install Node.js  
+To install Node.js, type the following command in your terminal:
+
+`sudo apt-get install nodejs`
+
+Then install the Node package manager, npm:
+
+`sudo apt-get install npm`
+
+Create a symbolic link for node, as many Node.js tools use this name to execute.
+
+`sudo ln -s /usr/bin/nodejs /usr/bin/node`
+
+Now you should have both the Node and npm commands working:
+
+`$ node -v
+v0.10.25
+$ npm -v
+1.3.10`
+
+### Retrieve glTF 1.0 JSON schema  
+
+`git clone https://github.com/KhronosGroup/glTF.git`
+
+## Install and configure Matic (https://github.com/mattyod/matic)
