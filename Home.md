@@ -16,6 +16,7 @@ These instructions describe how to construct documentation for browsing the glTF
 1. Ubuntu 14.04 64-bit Linux
 2. Node.js, version 0.10.25
 3. Matic (https://github.com/mattyod/matic)
+4. Jade
 
 ## Installation Instructions
 
@@ -46,10 +47,14 @@ Now you should have both the Node and npm commands working:
 
 Copy the 1.0 schema files ('_*.schema.json_' files located under '**1.0/schema**' directory) to a working directory.
 
-## Install and Configure Matic
+### Install and Configure Matic
 
 Matic is a build tool for generating HTML documentation from JSON schemas
 
 Install the Node.js package:
 
 `npm install -g matic`
+
+### Install Jade
+
+`$ npm install -g jade`
