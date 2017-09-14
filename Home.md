@@ -32,10 +32,10 @@ Create a symbolic link for node, as many Node.js tools use this name to execute.
 
 Now you should have both the Node and npm commands working:
 
-`$ node -v  
-v0.10.25  
-$ npm -v  
-1.3.10`
+    $ node -v  
+    v0.10.25  
+    $ npm -v  
+    1.3.10
 
 ### Retrieve glTF 1.0 JSON schema  
 
