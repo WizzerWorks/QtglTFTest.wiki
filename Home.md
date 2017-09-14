@@ -2,6 +2,8 @@ This page provides information for building and using the QtglTFTest application
 
 # glTF Resources
 
+glTF™ (GL Transmission Format) is a specification for the transmission and loading of 3D scenes and models by applications.
+
 Khronos Web Site: https://www.khronos.org/gltf  
 glTF 1.0 Specification: https://github.com/KhronosGroup/glTF/tree/master/specification/1.0
 
@@ -12,12 +14,13 @@ These instructions describe how to construct documentation for browsing the glTF
 ## Dependencies
 
 1. Ubuntu 14.04 64-bit Linux
-2. Node.js, version xxx
-3. Matic
+2. Node.js, version 0.10.25
+3. Matic (https://github.com/mattyod/matic)
 
 ## Installation Instructions
 
 ### Install Node.js  
+
 To install Node.js, type the following command in your terminal:
 
 `$ sudo apt-get install nodejs`
@@ -41,4 +44,10 @@ Now you should have both the Node and npm commands working:
 
 `$ git clone https://github.com/KhronosGroup/glTF.git`
 
-## Install and configure Matic (https://github.com/mattyod/matic)
+## Install and configure Matic
+
+Matic is a build tool for generating HTML documentation from JSON schemas
+
+Install the Node.js package:
+
+`npm install -g matic`
