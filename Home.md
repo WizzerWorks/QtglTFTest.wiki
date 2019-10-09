@@ -18,6 +18,14 @@ The QtglTFTest application is dependent on the [QtglTF](https://github.com/Wizze
 
 glTF validation is done via the Khronos Group [glTF-Validator](https://github.com/KhronosGroup/glTF-Validator) tool. Instructions for building and installing glTF-Validator can be found in the README.md file.
 
+### Install Dart SDK
+
+Download the Dart SDK from [here](https://dart.dev/tools/sdk/archive#dev-channel).
+
+Extract the contents:
+
+`unzip dartsdk-linux-x64-release.zip`
+
 # Generating Documentation
 
 Instructions for generating HTML documentation can be found on the [Generating HTML Documentation](https://github.com/WizzerWorks/QtglTFTest/wiki/Generating-HTML-Documentation) wiki.
