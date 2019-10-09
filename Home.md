@@ -6,6 +6,7 @@ glTF™ (GL Transmission Format) is a specification for the transmission and loa
 
 * Khronos Web Site: https://www.khronos.org/gltf  
 * glTF 1.0 Specification: https://github.com/KhronosGroup/glTF/tree/master/specification/1.0
+* gltTF Sample Models: https://github.com/KhronosGroup/glTF-Sample-Models
 
 # Generating Documentation
 
