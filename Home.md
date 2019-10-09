@@ -34,6 +34,14 @@ Add packages bin folder to your PATH (~/.pub-cache/bin):
 
 `export PATH=~/.pub-cache/bin:$PATH`
 
+Test dart by using:
+
+`dart --version`
+
+You should see something like:
+
+Dart VM version: 2.5.2 (Tue Oct 8 16:17:11 2019 +0200) on "linux_x64"
+
 # Generating Documentation
 
 Instructions for generating HTML documentation can be found on the [Generating HTML Documentation](https://github.com/WizzerWorks/QtglTFTest/wiki/Generating-HTML-Documentation) wiki.
