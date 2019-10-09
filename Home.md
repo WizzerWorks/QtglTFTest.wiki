@@ -22,7 +22,7 @@ glTF validation is done via the Khronos Group [glTF-Validator](https://github.co
 
 Download the Dart SDK from [here](https://dart.dev/tools/sdk/archive#dev-channel).
 
-Extract the contents:
+Extract the contents (in ~/Projects):
 
 `unzip dartsdk-linux-x64-release.zip`
 
