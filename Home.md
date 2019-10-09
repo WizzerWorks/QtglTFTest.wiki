@@ -26,6 +26,14 @@ Extract the contents:
 
 `unzip dartsdk-linux-x64-release.zip`
 
+Add Dart SDK bin folder to your PATH:
+
+`export PATH=~/Projects/dart-sdk/bin`
+
+Add packages bin folder to your PATH (~/.pub-cache/bin):
+
+`export PATH=~/.pub-cache/bin:$PATH`
+
 # Generating Documentation
 
 Instructions for generating HTML documentation can be found on the [Generating HTML Documentation](https://github.com/WizzerWorks/QtglTFTest/wiki/Generating-HTML-Documentation) wiki.
