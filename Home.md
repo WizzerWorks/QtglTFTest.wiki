@@ -11,7 +11,12 @@ glTF™ (GL Transmission Format) is a specification for the transmission and loa
 # Dependencies
 
 ## Build QtglTF widget
-The QtglTFTest application is dependent on the QtglTF widget. Instructions for building and installing QtglTF can be found [here]().
+
+The QtglTFTest application is dependent on the QtglTF widget. Instructions for building and installing QtglTF can be found [here](https://github.com/WizzerWorks/QtglTF/wiki).
+
+## Build glTF-Validator
+
+glTF validation is done via the Khronos Group [glTF-Validator](https://github.com/KhronosGroup/glTF-Validator) tool. Instructions for building and installing glTF-Validator can be found in the README.md file.
 
 # Generating Documentation
 
