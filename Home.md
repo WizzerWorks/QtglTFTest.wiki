@@ -10,6 +10,8 @@ glTF™ (GL Transmission Format) is a specification for the transmission and loa
 
 # Generating Documentation
 
+Instructions for generating HTML documentation can be found on the [Generating HTML Documentation](Generating HTML Documentation) wiki.
+
 These instructions describe how to construct documentation for browsing the glTF Schema.
 
 ## Dependencies
