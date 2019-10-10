@@ -30,7 +30,7 @@ You should see something like:
 
 > Dart VM version: 2.5.2 (Tue Oct 8 16:17:11 2019 +0200) on "linux_x64"
 
-# Detailed Instructions
+# Detailed Build Instructions
 
 ## Download glTF-Validator Source
 
@@ -47,13 +47,15 @@ $ cd glTF-Validator
 $ pub get
 ```
 
- to get dependencies.
+to get dependencies.
 
 ## Install glTF-Validator
 
 Run
 
-`$ pub global activate --source path ./` to add _gltf_validator_ executable to your PATH.
+`$ pub global activate --source path ./`
+
+to add _gltf_validator_ executable to your PATH.
 
 # Usage
 
