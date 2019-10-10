@@ -33,3 +33,16 @@ You should see something like:
 # Detailed Instructions
 
 ## Download glTF-Validator Source
+
+Download the source into your workarea:
+
+`git clone https://github.com/KhronosGroup/glTF-Validator.git`
+
+# Retrieve Dependencies
+
+From the repository root folder, run
+
+`cd glTF-Validator`
+`pub get`
+
+ to get dependencies.
