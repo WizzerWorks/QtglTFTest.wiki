@@ -1,4 +1,4 @@
-This page may be used to build and install the Khronos Group's glTF-Validator tool, used to validate glTF assets.
+This page may be used to build and install the Khronos Group's glTF-Validator tool, used to validate glTF 2.o assets.
 
 # Resources
 
