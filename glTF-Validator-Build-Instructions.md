@@ -38,11 +38,11 @@ Download the source into your workarea:
 
 `git clone https://github.com/KhronosGroup/glTF-Validator.git`
 
-# Retrieve Dependencies
+## Retrieve Dependencies
 
 From the repository root folder, run
 
-`cd glTF-Validator`
-`pub get`
+`cd glTF-Validator
+ pub get`
 
  to get dependencies.
