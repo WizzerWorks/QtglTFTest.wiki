@@ -16,13 +16,13 @@ The QtglTFTest application is dependent on the [QtglTF](https://github.com/Wizze
 
 ## Build glTF-Validator
 
-glTF validation is done via the Khronos Group [glTF-Validator](https://github.com/KhronosGroup/glTF-Validator) tool. Instructions for building and installing glTF-Validator can be found in the README.md file.
+glTF validation is done via the Khronos Group [glTF-Validator](https://github.com/KhronosGroup/glTF-Validator) tool. Instructions for building and installing glTF-Validator can be found in the README.md file. Detailed instructions have been captured on the [glTF-Validator Build Instructions](https://github.com/WizzerWorks/QtglTFTest/wiki/glTF-Validator-Build-Instructions) wiki page.
 
 ### Install Dart SDK
 
 Download the Dart SDK from [here](https://dart.dev/tools/sdk/archive#dev-channel).
 
-Extract the contents (in ~/Projects):
+Extract the contents (in _~/Projects_):
 
 `unzip dartsdk-linux-x64-release.zip`
 
@@ -30,7 +30,7 @@ Add Dart SDK bin folder to your PATH:
 
 `export PATH=~/Projects/dart-sdk/bin`
 
-Add packages bin folder to your PATH (~/.pub-cache/bin):
+Add packages bin folder to your PATH (_~/.pub-cache/bin_):
 
 `export PATH=~/.pub-cache/bin:$PATH`
 
