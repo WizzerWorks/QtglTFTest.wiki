@@ -21,7 +21,7 @@ TBD
 ### Install and Configure Json Schema for Humans
 TBD
 
-### Run Json Schema for Humacs
+### Run Json Schema for Humans
 TBD
 
 ## Installation Instructions for matic [Deprecated]
