@@ -8,7 +8,25 @@ These instructions describe how to construct documentation for browsing the glTF
 3. Matic (https://github.com/mattyod/matic)
 4. Jade, version 1.11.0 (https://www.npmjs.com/package/jade)
 
-## Installation Instructions
+## Installation Instructions for Json Schema For Humans
+
+This section provides information on how to generate HTML documentation for the glTF 1.0 and glTF 2.0 specifications using the Open Source tool, **Json Schema for Humans**.
+
+### Install Python
+TBD
+
+### Retrieve glTF 1.0 JSON schema
+TBD
+
+### Install and Configure Json Schema for Humans
+TBD
+
+### Run Json Schema for Humacs
+TBD
+
+## Installation Instructions for matic [Deprecated]
+
+This section provides information on how to generate HTML documentation for the glTF 1.0 specification using the Open Source tool, **matic**.
 
 ### Install Node.js  
 
