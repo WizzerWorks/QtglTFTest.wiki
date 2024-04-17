@@ -1,1 +1,1 @@
-Visit Wizzer Works at http://wizzerworks.com for information on other open source projects.
+Copyright (c) 2019-2024 Wizzer Works All rights reserved.
