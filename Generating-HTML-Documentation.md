@@ -15,7 +15,10 @@ This section provides information on how to generate HTML documentation for the 
 Instructions for installing python3 can be found at [Python Development Environment](https://github.com/magic-lantern-python-studio/mle-documentation/wiki/Python-Development-Environment).
 
 ### Retrieve glTF 1.0 JSON schema
-TBD
+
+`$ git clone https://github.com/KhronosGroup/glTF.git`
+
+Copy the 1.0 schema files ('_*.schema.json_' files located under '**1.0/schema**' directory) to a working directory.
 
 ### Install and Configure Json Schema for Humans
 
@@ -26,7 +29,8 @@ pip install json-schema-for-humans
 ~~~~~
 
 ### Run Json Schema for Humans
-TBD
+
+Instructions for running Json Schema for humans can be found at this pypi.org [web site](https://pypi.org/project/json-schema-for-humans/0.16.0/)
 
 ## Installation Instructions for matic [Deprecated]
 
