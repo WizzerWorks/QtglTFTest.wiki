@@ -30,6 +30,12 @@ Use the Python "pip" command to install Json Schema for Humans:
 pip install json-schema-for-humans
 ~~~~~
 
+The **json-scema-for-humans** programs will be installed to '_$HOME/.local/bin_'. Add this directory to your PATH:
+
+~~~~~
+export PATH=$HOME/.local/bin:$PATH
+~~~~~
+
 ### Run Json Schema for Humans
 
 Instructions for running Json Schema for humans can be found at this pypi.org [web site](https://pypi.org/project/json-schema-for-humans/0.16.0/)
