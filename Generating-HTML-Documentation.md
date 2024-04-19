@@ -16,9 +16,11 @@ Instructions for installing python3 can be found at [Python Development Environm
 
 ### Retrieve glTF 1.0 JSON schema
 
-`$ git clone https://github.com/KhronosGroup/glTF.git`
+~~~~~
+git clone https://github.com/KhronosGroup/glTF.git`
+~~~~~
 
-Copy the 1.0 schema files ('_*.schema.json_' files located under '**1.0/schema**' directory) to a working directory.
+Copy the 1.0 schema files ('_*.schema.json_' files located under '**specifications/1.0/schema**' directory) to a working directory.
 
 ### Install and Configure Json Schema for Humans
 
