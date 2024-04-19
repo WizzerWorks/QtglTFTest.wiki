@@ -20,7 +20,13 @@ Instructions for installing python3 can be found at [Python Development Environm
 git clone https://github.com/KhronosGroup/glTF.git`
 ~~~~~
 
-Copy the 1.0 schema files ('_*.schema.json_' files located under '**specifications/1.0/schema**' directory) to a working directory.
+Copy the 1.0 schema files ('_*.schema.json_' files located under '**specifications/1.0/schema**' directory) to a working directory in the QtglTFTest project. For example:
+
+~~~~~
+cd QtglTFTest
+mkdir -p doc/json-schema-for-humans/glTF-1.0-schema
+cp <glTF project dir>/specifications/1.0/schema/*.schema.json doc/json-schema-for-humans/glTF-1.0-schema
+~~~~~
 
 ### Install and Configure Json Schema for Humans
 
@@ -39,6 +45,14 @@ export PATH=$HOME/.local/bin:$PATH
 ### Run Json Schema for Humans
 
 Instructions for running Json Schema for humans can be found at this pypi.org [web site](https://pypi.org/project/json-schema-for-humans/0.16.0/)
+
+Basically, do the following in the GtglTFTest project:
+
+~~~~~
+mkdir -p doc/json-schema-for-humans/html
+cd doc/json-schema-for-humans/html
+generate-schema-doc ../glTF-1.0-schema
+~~~~~
 
 ## Installation Instructions for matic [Deprecated]
 
