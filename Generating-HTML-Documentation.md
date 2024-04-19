@@ -1,13 +1,14 @@
 
 These instructions describe how to construct documentation for browsing the glTF Schema.
 
-## Dependencies
-
-1. Ubuntu 22.04 64-bit Linux
-
 ## Installation Instructions for Json Schema For Humans
 
 This section provides information on how to generate HTML documentation for the glTF 1.0 and glTF 2.0 specifications using the Open Source tool, **Json Schema for Humans**.
+
+### Dependencies
+
+1. Ubuntu 22.04 64-bit Linux
+2. Python3
 
 ### Install Python
 
