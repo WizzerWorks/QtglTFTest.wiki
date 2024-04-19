@@ -46,7 +46,7 @@ export PATH=$HOME/.local/bin:$PATH
 
 Instructions for running Json Schema for humans can be found at this pypi.org [web site](https://pypi.org/project/json-schema-for-humans/0.16.0/)
 
-Basically, do the following in the GtglTFTest project:
+Basically, do the following in the QtglTFTest project:
 
 ~~~~~
 mkdir -p doc/json-schema-for-humans/html
