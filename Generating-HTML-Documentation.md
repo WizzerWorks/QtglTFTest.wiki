@@ -17,7 +17,12 @@ Instructions for installing python3 can be found at [Python Development Environm
 TBD
 
 ### Install and Configure Json Schema for Humans
-TBD
+
+Use the Python "pip" command to install Json Schema for Humans:
+
+~~~~~
+pip install json-schema-for-humans
+~~~~~
 
 ### Run Json Schema for Humans
 TBD
