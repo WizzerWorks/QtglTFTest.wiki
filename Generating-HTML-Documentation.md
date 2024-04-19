@@ -3,17 +3,15 @@ These instructions describe how to construct documentation for browsing the glTF
 
 ## Dependencies
 
-1. Ubuntu 14.04 64-bit Linux
-2. Node.js, version 0.10.25
-3. Matic (https://github.com/mattyod/matic)
-4. Jade, version 1.11.0 (https://www.npmjs.com/package/jade)
+1. Ubuntu 22.04 64-bit Linux
 
 ## Installation Instructions for Json Schema For Humans
 
 This section provides information on how to generate HTML documentation for the glTF 1.0 and glTF 2.0 specifications using the Open Source tool, **Json Schema for Humans**.
 
 ### Install Python
-TBD
+
+Instructions for installing python3 can be found at [Python Development Environment](https://github.com/magic-lantern-python-studio/mle-documentation/wiki/Python-Development-Environment).
 
 ### Retrieve glTF 1.0 JSON schema
 TBD
@@ -27,6 +25,12 @@ TBD
 ## Installation Instructions for matic [Deprecated]
 
 This section provides information on how to generate HTML documentation for the glTF 1.0 specification using the Open Source tool, **matic**.
+
+### Dependencies
+
+1. Node.js, version 0.10.25
+2. Matic (https://github.com/mattyod/matic)
+3. Jade, version 1.11.0 (https://www.npmjs.com/package/jade)
 
 ### Install Node.js  
 
