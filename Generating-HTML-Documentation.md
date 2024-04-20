@@ -9,6 +9,8 @@ This section provides information on how to generate HTML documentation for the 
 
 1. Ubuntu 22.04 64-bit Linux
 2. Python3
+3. pip
+4. [json-schema-for-humans](https://coveooss.github.io/json-schema-for-humans/#/)
 
 ### Install Python
 
