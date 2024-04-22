@@ -58,6 +58,9 @@ generate-schema-doc ../glTF-1.0-schema
 
 ## Installation Instructions for matic [Deprecated]
 
+> [!NOTE]
+> This use to work, but it now appears to be broken due to a Pug error.
+
 This section provides information on how to generate HTML documentation for the glTF 1.0 specification using the Open Source tool, **matic**.
 
 ### Dependencies
