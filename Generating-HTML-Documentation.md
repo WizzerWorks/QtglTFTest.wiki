@@ -64,7 +64,7 @@ This section provides information on how to generate HTML documentation for the 
 
 1. Node.js, version 0.10.25
 2. Matic (https://github.com/mattyod/matic)
-3. Jade, version 1.11.0 (https://www.npmjs.com/package/jade)
+3. Pug https://www.npmjs.com/package/pug) - formally known as Jade
 
 ### Install Node.js  
 
@@ -101,9 +101,9 @@ Install the Node.js matic package:
 
 `$ sudo npm install -g matic`
 
-### Install Jade
+### Install Pug (Jade)
 
-`$ sudo npm install -g jade`
+`$ sudo npm install -g pug`
 
 ## Run Matic
 
