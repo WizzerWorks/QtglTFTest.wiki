@@ -83,9 +83,9 @@ Create a symbolic link for node, as many Node.js tools use this name to execute.
 Now you should have both the Node and npm commands working:
 
     $ node -v  
-    v0.10.25  
+    v12.22.9
     $ npm -v  
-    1.3.10
+    8.5.1
 
 ### Retrieve glTF 1.0 JSON schema  
 
